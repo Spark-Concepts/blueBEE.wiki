@@ -38,7 +38,7 @@ See these links for more details.
 </UL>
 *approximate and may vary depending upon the RF environment
 
-# COMING SOON!!: 
+# COMING SOON!!
 Make your blueBEE BT10 a simple plug-and-play cable replacement solution with Spark Concepts blueUSB BT20!
 ![BT20](https://github.com/Spark-Concepts/blueBEE/blob/master/wiki/20140914_232635.jpg)
 
