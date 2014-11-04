@@ -4,6 +4,16 @@ Welcome to the Spark-Concepts blueBEE BT10 wiki!
 Swap in Bluetooth functionality without a major hardware redesign! The RN42-I/RM is a small form factor, low power Bluetooth radio module offering plug-in compatibility for the widely used 2 x 10 (2mm) socket typically used for XBee radio modules. 
 The Roving Networks’ RN42 module provides Bluetooth connectivity in legacy and existing designs that may have been based upon the 802.15.4 standard
 
+```
+<script type="text/javascript" src='http://amara.org/embedder-iframe'>
+</script>
+```
+
+```
+<div class="amara-embed" data-height="480px" data-width="854px" data-url="http://www.youtube.com/watch?v=5CKwCfLUwj4">
+</div>
+```
+
 See these links for more details.
 
 * [Spark Concepts](https://www.spark-concepts.com/)
