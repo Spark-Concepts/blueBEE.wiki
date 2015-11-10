@@ -40,7 +40,7 @@ See these links for more details.
 
 # COMING SOON!!
 True plug-and-play serial-USB cable replacement solution with Spark Concepts blueUSB BT20!
-![BT20](https://github.com/Spark-Concepts/blueBEE/blob/master/wiki/20140914_232635.jpg)
+![BT20](https://github.com/Spark-Concepts/blueBEE/blob/master/wiki/USB-BEE.jpg?raw=true)
 
 Website at: http://www.spark-concepts.com
 
